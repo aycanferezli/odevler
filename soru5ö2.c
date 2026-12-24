@@ -3,9 +3,8 @@
 int main() {
     char metin[201], temiz[201], ters[201], mesaj[201];
     int i, j = 0;
-
     printf("Metin giriniz: ");
-    fgets(metin, 201, stdin);
+    scanf("%d" , &metin);
 
     for (i = 0; metin[i] != '\0'; i++) {
         if ((metin[i] >= 'A' && metin[i] <= 'Z') ||
